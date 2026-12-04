@@ -77,3 +77,8 @@ NIM: 124140027
 - Handson 1: NavHost & NavController dasar
 - Handson 2: Passing data (rute bertipe dengan toRoute)
 - Handson 3: Bottom Navigation (bug back stack diperbaiki)
+
+## P6-Networking-REST-API - Networking REST API dengan Ktor
+- Handson 1: Ktor Client dasar & GET request
+- Handson 2: Repository & UiState (sealed interface + pesanUntuk)
+- Handson 3: Loading/Error UI dengan tombol Coba Lagi
