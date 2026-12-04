@@ -92,3 +92,8 @@ NIM: 124140027
 - Handson 1: Getar perangkat lewat expect/actual (Android bergetar, desktop hanya log)
 - Handson 2: Cek izin kamera (cek asli di Android, stub di desktop) dengan tombol Cek ulang
 - Handson 3: Mengambil GreetingRepository dengan koinInject()
+
+## P9-Integrasi-AI-API - Integrasi AI dengan Gemini
+- Handson 1: RealAiRepository memanggil generateContent lewat Ktor, hasilnya Result
+- Handson 2: buildPrompt dengan system instruction di depan pertanyaan
+- Handson 3: Layar chat dengan bubble, indikator memuat, dan auto-scroll
