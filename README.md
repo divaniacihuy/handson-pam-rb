@@ -72,3 +72,8 @@ NIM: 124140027
 - handson1
 - handson2
 - handson3
+
+## P5-Navigasi-Antar-Layar - Navigasi Antar Layar
+- Handson 1: NavHost & NavController dasar
+- Handson 2: Passing data (rute bertipe dengan toRoute)
+- Handson 3: Bottom Navigation (bug back stack diperbaiki)
