@@ -97,3 +97,9 @@ NIM: 124140027
 - Handson 1: RealAiRepository memanggil generateContent lewat Ktor, hasilnya Result
 - Handson 2: buildPrompt dengan system instruction di depan pertanyaan
 - Handson 3: Layar chat dengan bubble, indikator memuat, dan auto-scroll
+
+## P10-Testing-dan-DI - Testing dan Dependency Injection
+- CounterTest: unit test Arrange-Act-Assert (increment, decrement minimum 0, reset)
+- SessionLoggerTest: FakeClockProvider dengan TestTimeSource, durasi sesi deterministik
+- KoinModuleTest: appModule di-resolve lewat KoinTest dan inject(), stopKoin di AfterTest
+- Jalankan: ./gradlew :composeApp:desktopTest
