@@ -87,3 +87,8 @@ NIM: 124140027
 - Handson 1: Preferensi key-value persisten (jumlah aplikasi dibuka)
 - Handson 2: CatatanRepository (getAll sebagai Flow, tambah, hapus)
 - Handson 3: Catatan offline-first dengan LazyColumn, form tambah, dan hapus
+
+## P8-Platform-Specific-Features - Fitur Khusus Platform dan Koin
+- Handson 1: Getar perangkat lewat expect/actual (Android bergetar, desktop hanya log)
+- Handson 2: Cek izin kamera (cek asli di Android, stub di desktop) dengan tombol Cek ulang
+- Handson 3: Mengambil GreetingRepository dengan koinInject()
