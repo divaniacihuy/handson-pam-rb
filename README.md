@@ -82,3 +82,8 @@ NIM: 124140027
 - Handson 1: Ktor Client dasar & GET request
 - Handson 2: Repository & UiState (sealed interface + pesanUntuk)
 - Handson 3: Loading/Error UI dengan tombol Coba Lagi
+
+## P7-Local-Data-Storage - Penyimpanan Lokal dengan SQLDelight
+- Handson 1: Preferensi key-value persisten (jumlah aplikasi dibuka)
+- Handson 2: CatatanRepository (getAll sebagai Flow, tambah, hapus)
+- Handson 3: Catatan offline-first dengan LazyColumn, form tambah, dan hapus
